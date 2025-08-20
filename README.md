@@ -1,0 +1,2 @@
+# SmartInventory-Tracker---AI-Powered-Retail-Inventory-Management-System-DevOps-Project
+SmartInventory Tracker is a web application for retail businesses to manage inventory in real-time, with AI-driven stock replenishment predictions powered by AWS Lambda. It features a dashboard for tracking stock levels, supports image uploads for product verification and uses WebSockets for real-time stock updates across multiple users
